@@ -1,0 +1,19 @@
+# Data
+*.csv
+*.rds
+*.zip
+*.tar.gz
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Outputs
+outputs/
+results/
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
